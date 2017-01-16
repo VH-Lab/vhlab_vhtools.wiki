@@ -39,3 +39,4 @@ If you want to edit our code and post changes back to the distribution, we recom
 
     `git clone vhlab_thirdparty`
 
+3. In Matlab, type edit startup.m. Add the line run(['tools' filesep 'vhlab_vhtools' filesep 'vhtools_startup.m]). Save this file to your [Userpath]/Documents/MATLAB folder. Then re-open Matlab and you should be all set.
