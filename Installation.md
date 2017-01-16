@@ -11,3 +11,20 @@ Basic users should follow these steps (Mac, Linux, Windows):
 ***
 
 # Developer installation:
+
+If you want to edit our code and post changes back to the distribution, we recommend installing our tools directly from github. At the present time, Bower our package manager strips all of the .git developer information from its packages. So please do the following:
+
+1. On a command line, navigate to your [Userpath]/Documents/MATLAB folder. Then type `mkdir tools` and `cd tools` to navigate into the tools directory. ([Userpath is your pathname on your machine; could be C:\Users\myusername\Documents\MATLAB on a PC, or /Users/myusername/Documents/MATLAB on a Mac). 
+2. Run the following: 
+    `git clone vhlab_vhtools
+     git clone vhlab_Spike2Scripts
+     git clone vhlab_mlapp_AnimalMonitor
+     git clone vhlab_mlapp_RunExperiment
+     git clone vhlab_mlapp_TwoPhoton
+     git clone vhlab_mltbx_NewStim
+     git clone vhlab_mltbx_SeminarSchedule
+     git clone vhlab_mltbx_matlibraries
+     git clone vhlab_mltbx_toolbox
+     git clone vhlab_publishedstudies
+     git clone vhlab_thirdparty`
+
