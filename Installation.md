@@ -17,26 +17,26 @@ If you want to edit our code and post changes back to the distribution, we recom
 1. On a command line, navigate to your `[_Userpath_]/Documents/MATLAB` folder. Then type `mkdir tools` and `cd tools` to navigate into the tools directory. ([_Userpath_ is your pathname on your machine; could be `C:\Users\myusername\Documents\MATLAB` on a PC, or `/Users/myusername/Documents/MATLAB` on a Mac). 
 2. Run the following: 
 
-    `git clone vhlab_vhtools`
+    `git clone https://github.com/VH-Lab/vhlab_vhtools`
 
-    `git clone vhlab_Spike2Scripts`
+    `git clone https://github.com/VH-Lab/vhlab_Spike2Scripts`
 
-    `git clone vhlab_mlapp_AnimalMonitor`
+    `git clone https://github.com/VH-Lab/vhlab_mlapp_AnimalMonitor`
 
-    `git clone vhlab_mlapp_RunExperiment`
+    `git clone https://github.com/VH-Lab/vhlab_mlapp_RunExperiment`
 
-    `git clone vhlab_mlapp_TwoPhoton`
+    `git clone https://github.com/VH-Lab/vhlab_mlapp_TwoPhoton`
 
-    `git clone vhlab_mltbx_NewStim`
+    `git clone https://github.com/VH-Lab/vhlab_mltbx_NewStim`
 
-    `git clone vhlab_mltbx_SeminarSchedule`
+    `git clone https://github.com/VH-Lab/vhlab_mltbx_SeminarSchedule`
 
-    `git clone vhlab_mltbx_matlibraries`
+    `git clone https://github.com/VH-Lab/vhlab_mltbx_matlibraries`
 
-    `git clone vhlab_mltbx_toolbox`
+    `git clone https://github.com/VH-Lab/vhlab_mltbx_toolbox`
 
-    `git clone vhlab_publishedstudies`
+    `git clone https://github.com/VH-Lab/vhlab_publishedstudies`
 
-    `git clone vhlab_thirdparty`
+    `git clone https://github.com/VH-Lab/vhlab_thirdparty`
 
 3. In Matlab, type edit startup.m. Add the line `run(['tools' filesep 'vhlab_vhtools' filesep 'vhtools_startup.m'])`. Save this file to your `[_Userpath_]/Documents/MATLAB` folder. Then re-open Matlab and you should be all set.
