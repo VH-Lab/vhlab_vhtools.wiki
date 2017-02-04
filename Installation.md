@@ -41,4 +41,4 @@ If you want to edit our code and post changes back to the distribution, we recom
 
 3. In Matlab, type edit startup.m. Add the line `run(['tools' filesep 'vhlab_vhtools' filesep 'vhtools_startup.m'])`. Save this file to your `[_Userpath_]/Documents/MATLAB` folder. Then re-open Matlab and you should be all set.
 
-4. VH Lab members working on unpublished code probably want to follow [these instructions](https://sites.google.com/site/vhlabinternalsite/computers-1/software/data-analysis-for-projects) to download our private library. (Don't worry, world, these will become public quickly Unless it's garbage, then you will be spared having to read it.) 
+4. VH Lab members working on unpublished code probably want to follow [these instructions](https://sites.google.com/site/vhlabinternalsite/computers-1/software/data-analysis-for-projects) to download our private library. (Don't worry, world, these will become public quickly! Unless it's garbage, then you will be spared having to read it.) 
