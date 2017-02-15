@@ -18,25 +18,25 @@ That's it.
 
 3. If you have a PC, right now the best way to do it is to manually update each directory. For example:
 
-    `cd vhlab_vhtools; git pull; cd ..`
+    `cd vhlab_vhtools & git pull & cd ..`
 
-    `cd vhlab_Spike2Scripts; git pull; cd ..`
+    `cd vhlab_Spike2Scripts & git pull & cd ..`
 
-    `cd vhlab_mlapp_AnimalMonitor; git pull; cd ..`
+    `cd vhlab_mlapp_AnimalMonitor & git pull & cd ..`
 
-    `cd vhlab_mlapp_RunExperiment; git pull; cd ..`
+    `cd vhlab_mlapp_RunExperiment & git pull & cd ..`
 
-    `cd vhlab_mlapp_TwoPhoton; git pull; cd ..`
+    `cd vhlab_mlapp_TwoPhoton & git pull & cd ..`
 
-    `cd vhlab_mltbx_NewStim; git pull; cd ..`
+    `cd vhlab_mltbx_NewStim & git pull & cd ..`
 
-    `cd vhlab_mltbx_SeminarSchedule; git pull; cd ..`
+    `cd vhlab_mltbx_SeminarSchedule & git pull & cd ..`
 
-    `cd vhlab_mltbx_matlibraries; git pull; cd ..`
+    `cd vhlab_mltbx_matlibraries & git pull & cd ..`
 
-    `cd vhlab_mltbx_toolbox; git pull; cd ..`
+    `cd vhlab_mltbx_toolbox & git pull & cd ..`
 
-    `cd vhlab_publishedstudies; git pull; cd ..`
+    `cd vhlab_publishedstudies & git pull & cd ..`
 
-    `cd vhlab_thirdparty; git pull; cd ..`
+    `cd vhlab_thirdparty & git pull & cd ..`
 
