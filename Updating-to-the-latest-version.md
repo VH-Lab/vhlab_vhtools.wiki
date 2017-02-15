@@ -16,7 +16,7 @@ That's it.
 
     `vhlab_vhtools/updateallgithubdirs.sh`
 
-3. If you have a PC, right now the best way to do it is to manually update each directory. For example:
+3. If you have a PC and use DOS as the command line, then right now the best way to do it is to manually update each directory. For example:
 
     `cd vhlab_vhtools & git pull & cd ..`
 
