@@ -16,6 +16,9 @@ That's it.
 
     `vhlab_vhtools/updateallgithubdirs.sh`
 
+    (The first time you use this command, you may need to run `chmod 700 vhlab_vhtools/updateallgithubdirs.sh` to give yourself permission to run the function as an executable.")
+
+
 3. If you have a PC and use DOS as the command line, then right now the best way to do it is to manually update each directory. For example:
 
     `cd vhlab_vhtools & git pull & cd ..`
