@@ -19,27 +19,7 @@ That's it.
     (The first time you use this command, you may need to run `chmod 700 vhlab_vhtools/updateallgithubdirs.sh` to give yourself permission to run the function as an executable. If you receive "Permission denied", this is the fix.)
 
 
-3. If you have a PC and use DOS as the command line, then right now the best way to do it is to manually update each directory. For example:
+3. If you have a PC and use DOS as the command line, run:
 
-    `cd vhlab_vhtools & git pull & cd ..`
-
-    `cd vhlab_Spike2Scripts & git pull & cd ..`
-
-    `cd vhlab_mlapp_AnimalMonitor & git pull & cd ..`
-
-    `cd vhlab_mlapp_RunExperiment & git pull & cd ..`
-
-    `cd vhlab_mlapp_TwoPhoton & git pull & cd ..`
-
-    `cd vhlab_mltbx_NewStim & git pull & cd ..`
-
-    `cd vhlab_mltbx_SeminarSchedule & git pull & cd ..`
-
-    `cd vhlab_mltbx_matlibraries & git pull & cd ..`
-
-    `cd vhlab_mltbx_toolbox & git pull & cd ..`
-
-    `cd vhlab_publishedstudies & git pull & cd ..`
-
-    `cd vhlab_thirdparty & git pull & cd ..`
+    `vhlab_vhtools\updateallgithubdirs.bat`
 
