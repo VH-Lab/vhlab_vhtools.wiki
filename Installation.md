@@ -7,7 +7,7 @@ We recommend installing our tools directly from github.
 
     `git clone https://github.com/VH-Lab/vhlab_vhtools`
 
-    `git clone https://github.com/VH-Lab/vhlab_Spike2Scripts-Spike2`
+    `git clone https://github.com/VH-Lab/vhlab-Spike2Scripts-Spike2`
 
     `git clone https://github.com/VH-Lab/vhlab-AnimalMonitor-matlab`
 
