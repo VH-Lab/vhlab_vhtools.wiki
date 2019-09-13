@@ -13,3 +13,27 @@ We recommend installing our tools directly from github.
     `ndi_install([],2)`
 
 4. VH Lab members working on unpublished code probably want to follow [these instructions](https://sites.google.com/site/vhlabinternalsite/computers-1/software/data-analysis-for-projects) to download our private library. (Don't worry, world, these will become public quickly! Unless it's garbage, then you will be spared having to read it.) 
+
+
+
+
+# Required toolboxes
+
+To use all of our tools, we believe the following Matlab toolboxes are required:
+
+MATLAB
+Simulink
+Control System Toolbox
+Curve Fitting Toolbox
+Image Processing Toolbox
+Instrument Control Toolbox
+MATLAB Compiler
+Optimization Toolbox
+Parallel Computing Toolbox
+Signal Processing Toolbox
+Simscape
+Simscape Multibody
+Simulink Control Design
+Stateflow
+Statistics and Machine Learning Toolbox
+Symbolic Math Toolbox
