@@ -23,6 +23,7 @@ To use all of our tools, we believe the following Matlab toolboxes are required:
 
 MATLAB
 Simulink
+Bioinformatics Toolbox
 Control System Toolbox
 Curve Fitting Toolbox
 Image Processing Toolbox
