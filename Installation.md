@@ -4,7 +4,7 @@ We recommend installing our tools directly from github.
 
 1. Make sure `git` is installed on your machine. On Windows, go [here](https://git-scm.com/download/win). On Mac, open a terminal, and type xcode-select --install . Accept the license and wait for install.
 
-2. Download the file [ndi_install.m](https://raw.githubusercontent.com/VH-Lab/NDI-matlab/master/ndi_install.m) to your Desktop. Your web browser may want to save it with a '.txt' extension but please use only '.m'.
+2. Download the file [ndi_install.m](https://raw.githubusercontent.com/VH-Lab/NDI-matlab/main/ndi_install.m) to your Desktop. Your web browser may want to save it with a '.txt' extension but please use only '.m'.
  
 3. Run the following on the Matlab command line: 
 
